@@ -1,0 +1,164 @@
+body {
+    margin: 0%;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.body {
+    flex: 1;
+
+}
+
+.header {
+    background-color: #1f2937;
+    font-family: roboto;
+    padding-left: 200px;
+    padding-right: 120px;
+    margin: 0;
+
+}
+
+.logo {
+    font-weight: bolder;
+    color: #f9faf8;
+    font-size: 24px;
+}
+
+.heading-part {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.top-part {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.para-part {
+    color: #e5e7eb;
+    font-size: 18px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+
+.low-part {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+    padding-top: 100px;
+    padding-bottom: 120px;
+
+}
+
+.sign-up {
+    background-color: #3882f6;
+    font-size: 18px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    color: #e5e7eb;
+    font-weight: bolder;
+    border-color: #f9faf8;
+
+
+}
+
+.link {
+    display: flex;
+    gap: 25px;
+
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+.info {
+    display: flex;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    padding-top: 40px;
+    /* align-items: center; */
+    justify-content: center;
+}
+
+.img-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    gap: 35px;
+    margin-bottom: 50px;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    padding-top: 15px;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.mid {
+    background-color: #e5e7eb;
+    font-size: 36px;
+    color: #1f2937;
+    text-align: left;
+    padding-left: 200px;
+    padding-right: 120px;
+    padding-top: 150px;
+    padding-bottom: 150px;
+    /* font-weight: 300; */
+
+}
+
+.snd {
+    text-align: right;
+    font-weight: 900;
+    padding-top: 30px;
+}
+
+.below {
+    background-color: #3882f6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 150px;
+    padding-right: 150px;
+    margin: 75px;
+    border-radius: 15px;
+}
+
+.text1 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #f9faf8;
+    padding-bottom: 10px;
+}
+
+.text2 {
+    color: #f9faf8;
+    font-size: 25px;
+}
+
+.footer {
+    background-color: #1f2937;
+    text-align: center;
+    padding: 30px;
+    font-size: 30px;
+    color: #f9faf8;
+
+}
